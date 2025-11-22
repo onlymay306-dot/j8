@@ -1,0 +1,29 @@
+[
+    {
+        "name": "suresh",
+        "height": 150,
+        "age": 23
+    },
+    {
+        "name": "adam",
+        "height": 10,
+        "age": 17
+    }
+    ,{
+        "name": "zain",
+        "height": 50,
+        "age": 45
+    },{
+        "name": "murad",
+        "height": 74,
+        "age": 30
+    },{
+        "name": "nexus",
+        "height": 200,
+        "age": 24
+    },{
+        "name": "dona",
+        "height": 250,
+        "age": 23
+    }
+]
